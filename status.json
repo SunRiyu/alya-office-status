@@ -4,16 +4,16 @@
     "employees":  [
                       {
                           "deliverable":  "reports/2026-12-23-Cドライブ空き調査.md",
-                          "detail":  "自動運転を開始。未完了一覧の上から3件を割り振り",
+                          "detail":  "最初の仕事の報告を検品済み。残りは社長の判断待ち",
                           "id":  "pm",
                           "name":  "PM",
-                          "next_step":  "3人の報告を検品して次を選ぶ",
-                          "progress":  10,
+                          "next_step":  "許可リスト案と試験の修正案を決めてください",
+                          "progress":  60,
                           "role":  "分解・割り振り・進捗管理・検品・報告。自分では実装しない",
                           "started_at":  "2026-12-23T14:31:21+09:00",
-                          "state":  "working",
-                          "task":  "自動運転で次の仕事を割り振り",
-                          "updated_at":  "2026-12-23T14:31:21+09:00",
+                          "state":  "waiting-approval",
+                          "task":  "許可と修正の承認待ち",
+                          "updated_at":  "2026-12-23T14:43:24+09:00",
                           "visit_to":  null,
                           "carrying":  null,
                           "location":  "desk"
@@ -39,13 +39,13 @@
                           "detail":  "ときどき失敗する声エンジン起動試験の原因を調べる",
                           "id":  "core-dev",
                           "name":  "本体実装",
-                          "next_step":  "PMへ報告",
-                          "progress":  10,
+                          "next_step":  "試験の修正案を適用してよいか決めてください",
+                          "progress":  70,
                           "role":  "Alya本体の機能実装・修正と自動試験",
                           "started_at":  "2026-12-23T14:31:21+09:00",
-                          "state":  "working",
-                          "task":  "不安定な試験の原因調査",
-                          "updated_at":  "2026-12-23T14:31:21+09:00",
+                          "state":  "waiting-approval",
+                          "task":  "試験修正の承認待ち",
+                          "updated_at":  "2026-12-23T14:43:24+09:00",
                           "visit_to":  null,
                           "carrying":  null,
                           "location":  "desk"
@@ -164,5 +164,5 @@
                       }
                   ],
     "goal":  "Alyaの未完了の仕事を優先順に進める",
-    "updated_at":  "2026-12-23T14:40:10+09:00"
+    "updated_at":  "2026-12-23T14:43:24+09:00"
 }
