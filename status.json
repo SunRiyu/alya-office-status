@@ -4,16 +4,16 @@
     "employees":  [
                       {
                           "deliverable":  "reports/2026-12-23-Cドライブ空き調査.md",
-                          "detail":  "社長決定の2件（キャッシュ削除、範囲外調査）をストレージ担当へ依頼",
+                          "detail":  "自動化の設定を追加。ストレージ担当の報告待ち",
                           "id":  "pm",
                           "name":  "PM",
-                          "next_step":  "報告を検品",
-                          "progress":  30,
+                          "next_step":  "ストレージの報告を検品し、読み取り範囲の案の判断をもらう",
+                          "progress":  60,
                           "role":  "分解・割り振り・進捗管理・検品・報告。自分では実装しない",
                           "started_at":  null,
-                          "state":  "working",
-                          "task":  "キャッシュ削除と範囲外調査を依頼",
-                          "updated_at":  "2026-12-23T13:40:00+09:00",
+                          "state":  "waiting-approval",
+                          "task":  "読み取り範囲の案の確認待ち",
+                          "updated_at":  "2026-12-23T14:14:01+09:00",
                           "visit_to":  null,
                           "carrying":  null,
                           "location":  "desk"
@@ -164,5 +164,5 @@
                       }
                   ],
     "goal":  "会社を設立して、最初の仕事を回す",
-    "updated_at":  "2026-12-23T13:30:16+09:00"
+    "updated_at":  "2026-12-23T14:14:01+09:00"
 }
