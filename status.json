@@ -4,19 +4,19 @@
     "employees":  [
                       {
                           "deliverable":  "",
-                          "detail":  "C:減少の調査と同期件数の確認を並列で依頼",
+                          "detail":  "同期の報告を受領。C:調査の報告待ち",
                           "id":  "pm",
                           "name":  "PM",
-                          "next_step":  "2人の報告を検品",
-                          "progress":  30,
+                          "next_step":  "ストレージの報告を検品",
+                          "progress":  50,
                           "role":  "分解・割り振り・進捗管理・検品・報告。自分では実装しない",
                           "started_at":  null,
                           "state":  "working",
                           "task":  "調査と同期確認を割り振り",
-                          "updated_at":  "2026-12-23T13:22:53+09:00",
-                          "visit_to":  "storage-pco",
-                          "carrying":  "調査依頼",
-                          "location":  "visiting"
+                          "updated_at":  "2026-12-23T13:24:05+09:00",
+                          "visit_to":  null,
+                          "carrying":  null,
+                          "location":  "desk"
                       },
                       {
                           "deliverable":  "",
@@ -99,17 +99,17 @@
                           "location":  "desk"
                       },
                       {
-                          "deliverable":  "PMへの報告（件数は未確認）",
-                          "detail":  "未処理と競合の件数のみ確認",
+                          "deliverable":  "PMへの報告（競合0件、未処理は未確認）",
+                          "detail":  "競合0件を確認。郵便受けの未処理は未確認（G:が範囲外）",
                           "id":  "sync-dev",
                           "name":  "知識同期",
-                          "next_step":  "PMへ報告",
-                          "progress":  60,
+                          "next_step":  "G:の郵便受けフォルダーを作業対象に追加してください",
+                          "progress":  75,
                           "role":  "全分類の知識を自動で双方向同期し、競合は社長の選択へ回す",
                           "started_at":  null,
-                          "state":  "working",
-                          "task":  "同期の件数を確認中",
-                          "updated_at":  "2026-12-23T13:22:53+09:00",
+                          "state":  "waiting-approval",
+                          "task":  "郵便受けの追加待ち",
+                          "updated_at":  "2026-12-23T13:24:05+09:00",
                           "visit_to":  null,
                           "carrying":  null,
                           "location":  "desk"
@@ -164,5 +164,5 @@
                       }
                   ],
     "goal":  "会社を設立して、最初の仕事を回す",
-    "updated_at":  "2026-12-23T13:22:53+09:00"
+    "updated_at":  "2026-12-23T13:24:05+09:00"
 }
