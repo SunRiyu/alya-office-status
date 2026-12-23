@@ -59,9 +59,9 @@
                           "progress":  60,
                           "role":  "声・会話・録音。返答5秒・英語3秒を実測で示す",
                           "started_at":  "2026-12-23T14:31:21+09:00",
-                          "state":  "waiting-approval",
-                          "task":  "声の実装完了、版出し前",
-                          "updated_at":  "2026-12-23T14:40:10+09:00",
+                          "state":  "working",
+                          "task":  "冒頭が聞こえない不具合を調査",
+                          "updated_at":  "2026-12-24T00:01:14+09:00",
                           "visit_to":  null,
                           "carrying":  null,
                           "location":  "desk"
