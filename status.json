@@ -99,17 +99,17 @@
                           "location":  "desk"
                       },
                       {
-                          "deliverable":  "PMへの報告（競合0件、未処理は未確認）",
-                          "detail":  "追加された郵便受けの未処理件数を読み取りのみで確認",
+                          "deliverable":  "PMへの報告（未処理0件、競合0件）",
+                          "detail":  "未処理は両方向0件、競合0件を実測（13:25）",
                           "id":  "sync-dev",
                           "name":  "知識同期",
-                          "next_step":  "PMへ報告",
-                          "progress":  85,
+                          "next_step":  "割り振り待ち",
+                          "progress":  100,
                           "role":  "全分類の知識を自動で双方向同期し、競合は社長の選択へ回す",
                           "started_at":  null,
-                          "state":  "working",
-                          "task":  "郵便受けの件数を確認中",
-                          "updated_at":  "2026-12-23T13:25:35+09:00",
+                          "state":  "done",
+                          "task":  "同期件数の確認が完了",
+                          "updated_at":  "2026-12-23T13:26:59+09:00",
                           "visit_to":  null,
                           "carrying":  null,
                           "location":  "desk"
@@ -164,5 +164,5 @@
                       }
                   ],
     "goal":  "会社を設立して、最初の仕事を回す",
-    "updated_at":  "2026-12-23T13:25:35+09:00"
+    "updated_at":  "2026-12-23T13:26:59+09:00"
 }
