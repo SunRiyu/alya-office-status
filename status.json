@@ -4,19 +4,19 @@
     "employees":  [
                       {
                           "deliverable":  "",
-                          "detail":  "初回テスト（読み取り専用）を3人へ並列で依頼",
+                          "detail":  "3人の報告を検品済み。版・開く時間・同期件数・前回内訳は未確認",
                           "id":  "pm",
                           "name":  "PM",
-                          "next_step":  "3人の報告を検品",
-                          "progress":  20,
+                          "next_step":  "版の確認、時間の測り方、同期件数の確認方法、C:減少の調査を決めてください",
+                          "progress":  80,
                           "role":  "分解・割り振り・進捗管理・検品・報告。自分では実装しない",
                           "started_at":  null,
-                          "state":  "working",
-                          "task":  "初回テストを割り振り",
-                          "updated_at":  "2026-12-23T13:13:09+09:00",
-                          "visit_to":  "qa-real-machine",
-                          "carrying":  "テスト依頼",
-                          "location":  "visiting"
+                          "state":  "waiting-approval",
+                          "task":  "初回テストの判断待ち",
+                          "updated_at":  "2026-12-23T13:14:09+09:00",
+                          "visit_to":  null,
+                          "carrying":  null,
+                          "location":  "desk"
                       },
                       {
                           "deliverable":  "",
@@ -83,52 +83,52 @@
                           "location":  "desk"
                       },
                       {
-                          "deliverable":  "",
-                          "detail":  "C:とD:の空き容量、ストレージ内訳の前回結果の有無",
+                          "deliverable":  "PMへの報告（空き容量の実測値）",
+                          "detail":  "C:空き27.5GiB、D:空き3452GiBを実測。前回内訳は未確認",
                           "id":  "storage-pco",
                           "name":  "ストレージ/PCO",
-                          "next_step":  "PMへ報告",
-                          "progress":  10,
+                          "next_step":  "前回内訳を画面で確認し、C:減少を調査するか決めてください",
+                          "progress":  70,
                           "role":  "C:を軽く保ち、PCOの機能を段階的にAlyaへ吸収する",
                           "started_at":  null,
-                          "state":  "working",
-                          "task":  "空き容量と前回結果を確認",
-                          "updated_at":  "2026-12-23T13:13:09+09:00",
-                          "visit_to":  null,
-                          "carrying":  null,
-                          "location":  "desk"
+                          "state":  "waiting-approval",
+                          "task":  "内訳の確認方法の判断待ち",
+                          "updated_at":  "2026-12-23T13:14:09+09:00",
+                          "visit_to":  "pm",
+                          "carrying":  "容量の報告",
+                          "location":  "visiting"
                       },
                       {
-                          "deliverable":  "",
-                          "detail":  "知識同期の未処理と競合の件数",
+                          "deliverable":  "PMへの報告（件数は未確認）",
+                          "detail":  "現在の未処理・競合件数は未確認。記録上の値のみ確認",
                           "id":  "sync-dev",
                           "name":  "知識同期",
-                          "next_step":  "PMへ報告",
-                          "progress":  10,
+                          "next_step":  "郵便受けの読み取りを許可するか、件数を教えてください",
+                          "progress":  50,
                           "role":  "全分類の知識を自動で双方向同期し、競合は社長の選択へ回す",
                           "started_at":  null,
-                          "state":  "working",
-                          "task":  "同期の未処理と競合を確認",
-                          "updated_at":  "2026-12-23T13:13:09+09:00",
-                          "visit_to":  null,
-                          "carrying":  null,
-                          "location":  "desk"
+                          "state":  "waiting-approval",
+                          "task":  "同期件数の確認方法の判断待ち",
+                          "updated_at":  "2026-12-23T13:14:09+09:00",
+                          "visit_to":  "pm",
+                          "carrying":  "同期の報告",
+                          "location":  "visiting"
                       },
                       {
-                          "deliverable":  "",
-                          "detail":  "実機のAlyaの版とシャボン玉が開くまでの時間",
+                          "deliverable":  "PMへの報告（版・時間は未確認）",
+                          "detail":  "版と開く時間は未確認。プロセスの稼働のみ観測",
                           "id":  "qa-real-machine",
                           "name":  "実機QA",
-                          "next_step":  "PMへ報告",
-                          "progress":  10,
+                          "next_step":  "画面の版を教え、時間の起点・終点・合格値を決めてください",
+                          "progress":  50,
                           "role":  "実機で観測し、合格・不合格・未確認を判定する",
                           "started_at":  null,
-                          "state":  "working",
-                          "task":  "版と開く時間を観測",
-                          "updated_at":  "2026-12-23T13:13:09+09:00",
-                          "visit_to":  null,
-                          "carrying":  null,
-                          "location":  "desk"
+                          "state":  "waiting-approval",
+                          "task":  "版と時間の確認方法の判断待ち",
+                          "updated_at":  "2026-12-23T13:14:09+09:00",
+                          "visit_to":  "pm",
+                          "carrying":  "観測の報告",
+                          "location":  "visiting"
                       },
                       {
                           "deliverable":  "",
@@ -164,5 +164,5 @@
                       }
                   ],
     "goal":  "会社を設立して、最初の仕事を回す",
-    "updated_at":  "2026-12-23T13:13:09+09:00"
+    "updated_at":  "2026-12-23T13:14:09+09:00"
 }
