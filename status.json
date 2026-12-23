@@ -20,16 +20,16 @@
                       },
                       {
                           "deliverable":  "",
-                          "detail":  "",
+                          "detail":  "PCO吸収の次段（学習、重複、似た画像）の設計",
                           "id":  "architect",
                           "name":  "設計",
-                          "next_step":  "割り振り待ち",
-                          "progress":  null,
+                          "next_step":  "PMへ報告",
+                          "progress":  10,
                           "role":  "設計・仕様。実装担当が迷わず作れる仕様書・設計メモを出す",
-                          "started_at":  null,
-                          "state":  "idle",
-                          "task":  "待機中",
-                          "updated_at":  "2026-12-23T11:30:00+09:00",
+                          "started_at":  "2026-12-23T14:39:38+09:00",
+                          "state":  "working",
+                          "task":  "PCO吸収の次段を設計",
+                          "updated_at":  "2026-12-23T14:39:38+09:00",
                           "visit_to":  null,
                           "carrying":  null,
                           "location":  "desk"
@@ -52,16 +52,16 @@
                       },
                       {
                           "deliverable":  "",
-                          "detail":  "声がWindowsの声に替わる原因と速さの記録を読み取りで確認",
+                          "detail":  "原因を記録で確認。修正は社長の判断待ち",
                           "id":  "voice-dev",
                           "name":  "音声・会話",
-                          "next_step":  "PMへ報告",
-                          "progress":  10,
+                          "next_step":  "使う声と、待つか速さ優先かを決めてください",
+                          "progress":  60,
                           "role":  "声・会話・録音。返答5秒・英語3秒を実測で示す",
                           "started_at":  "2026-12-23T14:31:21+09:00",
-                          "state":  "working",
-                          "task":  "声の切り替わりと速さを確認",
-                          "updated_at":  "2026-12-23T14:31:21+09:00",
+                          "state":  "waiting-approval",
+                          "task":  "声の方針の判断待ち",
+                          "updated_at":  "2026-12-23T14:39:38+09:00",
                           "visit_to":  null,
                           "carrying":  null,
                           "location":  "desk"
@@ -164,5 +164,5 @@
                       }
                   ],
     "goal":  "Alyaの未完了の仕事を優先順に進める",
-    "updated_at":  "2026-12-23T14:31:21+09:00"
+    "updated_at":  "2026-12-23T14:39:38+09:00"
 }
