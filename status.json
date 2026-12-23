@@ -55,13 +55,13 @@
                           "detail":  "原因を記録で確認。修正は社長の判断待ち",
                           "id":  "voice-dev",
                           "name":  "音声・会話",
-                          "next_step":  "使う声と、待つか速さ優先かを決めてください",
-                          "progress":  60,
+                          "next_step":  "PMへ報告",
+                          "progress":  30,
                           "role":  "声・会話・録音。返答5秒・英語3秒を実測で示す",
                           "started_at":  "2026-12-23T14:31:21+09:00",
-                          "state":  "waiting-approval",
-                          "task":  "声の方針の判断待ち",
-                          "updated_at":  "2026-12-23T14:39:38+09:00",
+                          "state":  "working",
+                          "task":  "英語の声の時間切れを調査",
+                          "updated_at":  "2026-12-23T14:40:10+09:00",
                           "visit_to":  null,
                           "carrying":  null,
                           "location":  "desk"
@@ -119,13 +119,13 @@
                           "detail":  "合格線は決定（クリックから全ボタンまで3秒以内）。版と時間は未確認",
                           "id":  "qa-real-machine",
                           "name":  "実機QA",
-                          "next_step":  "PMへ報告",
-                          "progress":  20,
+                          "next_step":  "Alyaの画面で版と確認一覧を見てください",
+                          "progress":  70,
                           "role":  "実機で観測し、合格・不合格・未確認を判定する",
                           "started_at":  "2026-12-23T14:31:21+09:00",
-                          "state":  "working",
-                          "task":  "版と確認記録を読み取り中",
-                          "updated_at":  "2026-12-23T14:31:21+09:00",
+                          "state":  "waiting-approval",
+                          "task":  "画面での確認待ち",
+                          "updated_at":  "2026-12-23T14:40:10+09:00",
                           "visit_to":  null,
                           "carrying":  null,
                           "location":  "desk"
@@ -164,5 +164,5 @@
                       }
                   ],
     "goal":  "Alyaの未完了の仕事を優先順に進める",
-    "updated_at":  "2026-12-23T14:39:38+09:00"
+    "updated_at":  "2026-12-23T14:40:10+09:00"
 }
