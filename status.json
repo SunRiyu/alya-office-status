@@ -93,10 +93,10 @@
                           "started_at":  null,
                           "state":  "waiting-approval",
                           "task":  "内訳の確認方法の判断待ち",
-                          "updated_at":  "2026-12-23T13:14:09+09:00",
-                          "visit_to":  "pm",
-                          "carrying":  "容量の報告",
-                          "location":  "visiting"
+                          "updated_at":  "2026-12-23T13:14:52+09:00",
+                          "visit_to":  null,
+                          "carrying":  null,
+                          "location":  "desk"
                       },
                       {
                           "deliverable":  "PMへの報告（件数は未確認）",
@@ -109,10 +109,10 @@
                           "started_at":  null,
                           "state":  "waiting-approval",
                           "task":  "同期件数の確認方法の判断待ち",
-                          "updated_at":  "2026-12-23T13:14:09+09:00",
-                          "visit_to":  "pm",
-                          "carrying":  "同期の報告",
-                          "location":  "visiting"
+                          "updated_at":  "2026-12-23T13:14:52+09:00",
+                          "visit_to":  null,
+                          "carrying":  null,
+                          "location":  "desk"
                       },
                       {
                           "deliverable":  "PMへの報告（版・時間は未確認）",
@@ -125,10 +125,10 @@
                           "started_at":  null,
                           "state":  "waiting-approval",
                           "task":  "版と時間の確認方法の判断待ち",
-                          "updated_at":  "2026-12-23T13:14:09+09:00",
-                          "visit_to":  "pm",
-                          "carrying":  "観測の報告",
-                          "location":  "visiting"
+                          "updated_at":  "2026-12-23T13:14:52+09:00",
+                          "visit_to":  null,
+                          "carrying":  null,
+                          "location":  "desk"
                       },
                       {
                           "deliverable":  "",
@@ -164,5 +164,5 @@
                       }
                   ],
     "goal":  "会社を設立して、最初の仕事を回す",
-    "updated_at":  "2026-12-23T13:14:09+09:00"
+    "updated_at":  "2026-12-23T13:14:52+09:00"
 }
