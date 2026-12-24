@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","role":"依頼文の版、実行方法と許可リストの案を整える（PMとも社員とも別）","state":"done","task":"社長の指示を1枚にまとめた","detail":"prompts/社長の指示まとめ.md","next_step":"社長の確認待ち","progress":100,"deliverable":"reports/確認の記録.md","started_at":"2026-12-24T16:51:00+09:00","updated_at":"2026-12-24T16:53:14+09:00","visit_to":null,"carrying":null,"location":"desk"}
     ],
     "goal":"Alyaの未完了の仕事を優先順に進める",
-    "updated_at":  "2026-12-24T22:40:49+09:00"
+    "updated_at":  "2026-12-24T22:45:50+09:00"
 }
