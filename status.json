@@ -15,6 +15,6 @@
         {"id":"docs-records","name":"記録・進行表","role":"決まったことと未確認のことをファイルに残す","state":"done","task":"社員の報告表を作成","detail":"流れの要点も保存","next_step":"割り振り待ち","progress":100,"deliverable":"reports/活動記録","started_at":"2026-12-24T23:22:00+09:00","updated_at":"2026-12-24T23:26:26+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"prompt-governor","name":"プロンプト統括","role":"依頼文の版、実行方法と許可リストの案を整える（PMとも社員とも別）","state":"done","task":"最初の最終報告書を作成","detail":"第三者評価は承認待ち","next_step":"社長の承認待ち","progress":100,"deliverable":"prompts","started_at":"2026-12-24T23:22:00+09:00","updated_at":"2026-12-24T23:26:26+09:00","visit_to":null,"carrying":null,"location":"desk"}
     ],
-    "goal":"Alyaの未完了の仕事を優先順に進める",
+    "goal":"利用上限のため全員停止中（作業中の表示は途中の状態）",
     "updated_at":  "2026-12-24T23:31:29+09:00"
 }
