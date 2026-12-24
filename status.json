@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","role":"分解・割り振り・進捗管理・検品・報告。自分では実装しない","state":"working","task":"3Dオフィスの再現を割り振り","detail":"第1段は2D画面。0.27.0は版出し済みで実機未確認","next_step":"2人の報告を検品","progress":10,"deliverable":"reports/Noの記録.md","started_at":"2026-12-24T16:21:00+09:00","updated_at":"2026-12-24T16:28:04+09:00","visit_to":null,"carrying":null,"location":"desk"},
-        {"id":"architect","name":"設計","role":"設計・仕様。実装担当が迷わず作れる仕様書・設計メモを出す","state":"working","task":"3Dオフィスの段階計画を作成中","detail":"ライブラリ版の資料の有無も確認","next_step":"終了後にPMへ報告","progress":10,"deliverable":"","started_at":"2026-12-24T17:33:00+09:00","updated_at":"2026-12-24T17:33:32+09:00","visit_to":null,"carrying":null,"location":"desk"},
+        {"id":"architect","name":"設計","role":"設計・仕様。実装担当が迷わず作れる仕様書・設計メモを出す","state":"done","task":"3Dオフィスの段階計画を提出","detail":"元の画面の資料はPC内に無し","next_step":"割り振り待ち","progress":100,"deliverable":"","started_at":"2026-12-24T17:33:00+09:00","updated_at":"2026-12-24T17:35:17+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"core-dev","name":"本体実装","role":"Alya本体の機能実装・修正と自動試験","state":"done","task":"地名の聞き取り違い対策を実装済み","detail":"試験は合格。実機は未確認","next_step":"版出し待ち","progress":100,"deliverable":"","started_at":"2026-12-24T16:49:00+09:00","updated_at":"2026-12-24T16:59:45+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"voice-dev","name":"音声・会話","role":"声・会話・録音。返答5秒・英語3秒を実測で示す","state":"done","task":"全文読み上げを実装済み","detail":"声の試験は合格。実機は未確認","next_step":"版出し待ち","progress":100,"deliverable":"","started_at":"2026-12-24T17:13:00+09:00","updated_at":"2026-12-24T17:20:55+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"ui-dev","name":"画面・UI","role":"シャボン玉・設定画面など、見やすく迷わない画面","state":"working","task":"3Dオフィス第1段の画面を作成中","detail":"2Dの社員一覧と状態表示","next_step":"終了後にPMへ報告","progress":10,"deliverable":"","started_at":"2026-12-24T17:33:00+09:00","updated_at":"2026-12-24T17:33:32+09:00","visit_to":null,"carrying":null,"location":"desk"},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","role":"依頼文の版、実行方法と許可リストの案を整える（PMとも社員とも別）","state":"done","task":"確認画面の分析と案を作成済み","detail":"設定は未適用","next_step":"社長の適用判断待ち","progress":100,"deliverable":"reports/確認の記録.md","started_at":"2026-12-24T16:51:00+09:00","updated_at":"2026-12-24T16:53:14+09:00","visit_to":null,"carrying":null,"location":"desk"}
     ],
     "goal":"Alyaの未完了の仕事を優先順に進める",
-    "updated_at":  "2026-12-24T17:33:32+09:00"
+    "updated_at":  "2026-12-24T17:35:17+09:00"
 }
