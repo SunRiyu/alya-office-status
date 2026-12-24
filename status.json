@@ -15,6 +15,6 @@
         {"id":"docs-records","name":"記録・進行表","role":"決まったことと未確認のことをファイルに残す","state":"idle","task":"待機中","detail":"","next_step":"割り振り待ち","progress":null,"deliverable":"","started_at":null,"updated_at":"2026-12-24T15:50:17+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"prompt-governor","name":"プロンプト統括","role":"依頼文の版、実行方法と許可リストの案を整える（PMとも社員とも別）","state":"idle","task":"待機中","detail":"定義を追加","next_step":"割り振り待ち","progress":null,"deliverable":"","started_at":null,"updated_at":"2026-12-24T15:50:17+09:00","visit_to":null,"carrying":null,"location":"desk"}
     ],
-    "goal":  "Alyaの未完了の仕事を優先順に進める",
+    "goal":"Alyaの未完了の仕事を優先順に進める",
     "updated_at":  "2026-12-24T15:59:06+09:00"
 }
