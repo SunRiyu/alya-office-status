@@ -2,11 +2,11 @@
     "_note":  "これは雛形です。PMが割り振り・状態変化・完了・承認依頼のたびに更新します。連携で情報を渡すときは visit_to（相手のid）と carrying（渡すものの短い名前）を書き、渡し終えたら両方 null に戻します。location は desk / visiting / returning。鍵や秘密の値は絶対に書かないでください。taskは吹き出しに出るので短く書いてください。",
     "company":  "Alya開発会社",
     "employees":  [
-        {"id":"pm","name":"PM","role":"分解・割り振り・進捗管理・検品・報告。自分では実装しない","state":"waiting-approval","task":"0.28.0の実機確認待ち","detail":"版出し済み。実機は未確認","next_step":"社長に、0.28.0へ切り替えて声と3Dオフィスを確かめてほしい","progress":95,"deliverable":"reports/Noの記録.md","started_at":"2026-12-24T16:21:00+09:00","updated_at":"2026-12-24T16:28:04+09:00","visit_to":null,"carrying":null,"location":"desk"},
+        {"id":"pm","name":"PM","role":"分解・割り振り・進捗管理・検品・報告。自分では実装しない","state":"working","task":"3Dオフィスの直しを割り振り","detail":"実機で開くことは確認。声の確認は未","next_step":"画面担当の報告を検品","progress":30,"deliverable":"reports/Noの記録.md","started_at":"2026-12-24T16:21:00+09:00","updated_at":"2026-12-24T16:28:04+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"architect","name":"設計","role":"設計・仕様。実装担当が迷わず作れる仕様書・設計メモを出す","state":"done","task":"3Dオフィスの段階計画を提出","detail":"元の画面の資料はPC内に無し","next_step":"割り振り待ち","progress":100,"deliverable":"","started_at":"2026-12-24T17:33:00+09:00","updated_at":"2026-12-24T17:35:17+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"core-dev","name":"本体実装","role":"Alya本体の機能実装・修正と自動試験","state":"done","task":"安全確認の指摘2点を修正済み","detail":"専用の試験27件は合格。実機は未確認","next_step":"版出し待ち","progress":100,"deliverable":"","started_at":"2026-12-24T18:48:00+09:00","updated_at":"2026-12-24T18:48:32+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"voice-dev","name":"音声・会話","role":"声・会話・録音。返答5秒・英語3秒を実測で示す","state":"done","task":"AivisSpeechの起動待ちを修正済み","detail":"声の試験は合格。実機は未確認","next_step":"版出し待ち","progress":100,"deliverable":"","started_at":"2026-12-24T19:26:00+09:00","updated_at":"2026-12-24T19:26:10+09:00","visit_to":null,"carrying":null,"location":"desk"},
-        {"id":"ui-dev","name":"画面・UI","role":"シャボン玉・設定画面など、見やすく迷わない画面","state":"done","task":"12人の画像を反映済み","detail":"全体の試験937件合格。実機は未確認","next_step":"版出し待ち","progress":100,"deliverable":"office/web/screenshots","started_at":"2026-12-24T19:17:00+09:00","updated_at":"2026-12-24T19:17:24+09:00","visit_to":null,"carrying":null,"location":"desk"},
+        {"id":"ui-dev","name":"画面・UI","role":"シャボン玉・設定画面など、見やすく迷わない画面","state":"working","task":"3Dをイラストに忠実に作り直し中","detail":"閉じる操作の直しも対応","next_step":"比較写真をPMへ報告","progress":5,"deliverable":"office/web/screenshots","started_at":"2026-12-24T19:17:00+09:00","updated_at":"2026-12-24T19:17:24+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"storage-pco","name":"ストレージ/PCO","role":"C:を軽く保ち、PCOの機能を段階的にAlyaへ吸収する","state":"idle","task":"保留中","detail":"C:の未特定分とPCOは社長の指示で保留","next_step":"割り振り待ち","progress":null,"deliverable":"reports/2026-12-23-Cドライブ空き調査.md","started_at":null,"updated_at":"2026-12-24T15:50:17+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"sync-dev","name":"知識同期","role":"全分類の知識を自動で双方向同期し、競合は社長の選択へ回す","state":"idle","task":"待機中","detail":"最後の確認は12-23 13:25（未処理0、競合0）","next_step":"割り振り待ち","progress":null,"deliverable":"","started_at":null,"updated_at":"2026-12-24T15:50:17+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"qa-real-machine","name":"実機QA","role":"実機で観測し、合格・不合格・未確認を判定する","state":"review","task":"社長の実機確認を受け取り中","detail":"社長が0.27.0の設定画面で実施。合否は聞き取り中","next_step":"合否を聞いて記録する","progress":60,"deliverable":"","started_at":null,"updated_at":"2026-12-24T19:28:00+09:00","visit_to":null,"carrying":null,"location":"desk"},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","role":"依頼文の版、実行方法と許可リストの案を整える（PMとも社員とも別）","state":"done","task":"確認画面の分析と案を作成済み","detail":"設定は未適用","next_step":"社長の適用判断待ち","progress":100,"deliverable":"reports/確認の記録.md","started_at":"2026-12-24T16:51:00+09:00","updated_at":"2026-12-24T16:53:14+09:00","visit_to":null,"carrying":null,"location":"desk"}
     ],
     "goal":"Alyaの未完了の仕事を優先順に進める",
-    "updated_at":  "2026-12-24T19:54:13+09:00"
+    "updated_at":  "2026-12-24T20:00:49+09:00"
 }
