@@ -13,8 +13,8 @@
         {"id":"security","name":"セキュリティ","role":"承認ゲートと禁止事項が守られているか確認し、危険な変更を止める","state":"done","task":"許可の下書きを確認済み","detail":"禁止の2件は0件。ほかの差分なし","next_step":"割り振り待ち","progress":100,"deliverable":"","started_at":"2026-12-24T16:22:00+09:00","updated_at":"2026-12-24T16:28:04+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"legal-auditor","name":"法監査委員","role":"法令に合わない内容を警告し、法律の中で進める案を出す","state":"idle","task":"待機中","detail":"定義を追加。会社画面の法監査は提出済み","next_step":"割り振り待ち","progress":null,"deliverable":"reports/2026-12-24-オフィス取り込み計画.md","started_at":null,"updated_at":"2026-12-24T15:50:17+09:00","visit_to":null,"carrying":null,"location":"desk"},
         {"id":"docs-records","name":"記録・進行表","role":"決まったことと未確認のことをファイルに残す","state":"idle","task":"待機中","detail":"","next_step":"割り振り待ち","progress":null,"deliverable":"","started_at":null,"updated_at":"2026-12-24T15:50:17+09:00","visit_to":null,"carrying":null,"location":"desk"},
-        {"id":"prompt-governor","name":"プロンプト統括","role":"依頼文の版、実行方法と許可リストの案を整える（PMとも社員とも別）","state":"working","task":"確認画面のYes/Noを分析中","detail":"聞かずに済む型の案を作成","next_step":"終了後にPMへ報告","progress":10,"deliverable":"","started_at":"2026-12-24T16:51:00+09:00","updated_at":"2026-12-24T16:51:36+09:00","visit_to":null,"carrying":null,"location":"desk"}
+        {"id":"prompt-governor","name":"プロンプト統括","role":"依頼文の版、実行方法と許可リストの案を整える（PMとも社員とも別）","state":"done","task":"確認画面の分析と案を作成済み","detail":"設定は未適用","next_step":"社長の適用判断待ち","progress":100,"deliverable":"reports/確認の記録.md","started_at":"2026-12-24T16:51:00+09:00","updated_at":"2026-12-24T16:53:14+09:00","visit_to":null,"carrying":null,"location":"desk"}
     ],
     "goal":"Alyaの未完了の仕事を優先順に進める",
-    "updated_at":  "2026-12-24T16:51:36+09:00"
+    "updated_at":  "2026-12-24T16:53:14+09:00"
 }
