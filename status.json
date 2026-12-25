@@ -2,7 +2,7 @@
     "_note":  "これは雛形です。PMが割り振り・状態変化・完了・承認依頼のたびに更新します。連携で情報を渡すときは visit_to（相手のid）と carrying（渡すものの短い名前）を書き、渡し終えたら両方 null に戻します。location は desk / visiting / returning。鍵や秘密の値は絶対に書かないでください。taskは吹き出しに出るので短く書いてください。",
     "company":  "Alya開発会社",
     "employees":  [
-        {"id":"pm","name":"PM","state":"working","task":"不合格3件の直しと0.31.0を割り振り","detail":"0.30.0実機: 合格6、不合格3、未確認1","location":"desk","carrying":null,"visit_to":null,"updated_at":"2026-12-25T19:30:00+09:00"},
+        {"id":"pm","name":"PM","state":"working","task":"不合格3件の直しと0.31.0を割り振り","detail":"0.30.0実機: 合格6、不合格3、未確認1","location":"desk","carrying":null,"visit_to":null,"updated_at":"2026-12-25T18:05:00+09:00"},
         {"id":"architect","name":"設計","state":"waiting-approval","task":"反省会ボタンの設計が完成","next_step":"窓を開く方式などの判断5件","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"反省会の時刻を複数に・0.31.0","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"working","task":"会話停止と勝手な発話の直し","location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":"不合格3件の直しと、承認制の移動（0.31.0）",
-    "updated_at":  "2026-12-25T19:30:00+09:00"
+    "updated_at":  "2026-12-25T18:05:00+09:00"
 }
