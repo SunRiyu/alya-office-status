@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"review","task":"0.31.0の全体試験","location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"waiting-approval","task":"反省会ボタンの設計が完成","next_step":"窓を開く方式などの判断5件","location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"done","task":"反省会ボタンの設計（回答済み）","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"0.31.0の本体（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"不合格6・8の直し（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"判断待ちの表と0.31.0の画面","location":"desk","carrying":null,"visit_to":null},
@@ -13,7 +13,7 @@
         {"id":"security","name":"セキュリティ","state":"done","task":"削除の直しの審査：合格","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null},
-        {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null}
+        {"id":"prompt-governor","name":"プロンプト統括","state":"working","task":"反省会の手順書と自動化の下書き","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":"0.31.0の全体試験と版出しの承認",
     "updated_at":  "2026-12-25T18:24:00+09:00"
