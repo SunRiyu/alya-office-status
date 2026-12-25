@@ -2,11 +2,11 @@
     "_note":  "これは雛形です。PMが割り振り・状態変化・完了・承認依頼のたびに更新します。連携で情報を渡すときは visit_to（相手のid）と carrying（渡すものの短い名前）を書き、渡し終えたら両方 null に戻します。location は desk / visiting / returning。鍵や秘密の値は絶対に書かないでください。taskは吹き出しに出るので短く書いてください。",
     "company":  "Alya開発会社",
     "employees":  [
-        {"id":"pm","name":"PM","state":"waiting-approval","task":"新しい会話への切替待ち","next_step":"/clearの後に引き継ぎの文を貼る","location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
+        {"id":"pm","name":"PM","state":"working","task":"進行中の仕事を管理中","location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"working","task":"投資アプリの工程表を作成","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"依頼文の名称を「音楽」に直す","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
-        {"id":"ui-dev","name":"画面・UI","state":"done","task":"看板に顔と名前を入れる","location":"desk","carrying":null,"visit_to":null},
+        {"id":"ui-dev","name":"画面・UI","state":"working","task":"進行中ボードと色の画面","location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"引き継ぎを作成中","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.0：看板・色・検索・音楽",
-    "updated_at":  "2026-12-26T00:01:06+09:00"
+    "updated_at":  "2026-12-26T00:04:33+09:00"
 }
