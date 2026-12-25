@@ -9,11 +9,11 @@
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"判断待ちの表と0.31.0の画面","location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"承認制と戻すの直し（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
-        {"id":"qa-real-machine","name":"実機QA","state":"working","task":"0.31.0の実機確認の手順","location":"desk","carrying":null,"visit_to":null},
-        {"id":"security","name":"セキュリティ","state":"working","task":"ノワール自動化の審査","location":"desk","carrying":null,"visit_to":null},
+        {"id":"qa-real-machine","name":"実機QA","state":"done","task":"0.31.0の実機確認の手順","location":"desk","carrying":null,"visit_to":null},
+        {"id":"security","name":"セキュリティ","state":"done","task":"審査：不合格、直し中","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"指示の記録","location":"desk","carrying":null,"visit_to":null},
-        {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"反省会の手順書と下書き","location":"desk","carrying":null,"visit_to":null}
+        {"id":"prompt-governor","name":"プロンプト統括","state":"working","task":"審査の指摘を直す","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":"0.31.0の全体試験と版出しの承認",
     "updated_at":  "2026-12-25T18:36:00+09:00"
