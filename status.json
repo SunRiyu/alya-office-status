@@ -2,19 +2,19 @@
     "_note":  "これは雛形です。PMが割り振り・状態変化・完了・承認依頼のたびに更新します。連携で情報を渡すときは visit_to（相手のid）と carrying（渡すものの短い名前）を書き、渡し終えたら両方 null に戻します。location は desk / visiting / returning。鍵や秘密の値は絶対に書かないでください。taskは吹き出しに出るので短く書いてください。",
     "company":  "Alya開発会社",
     "employees":  [
-        {"id":"pm","name":"PM","state":"working","task":"全体試験。通れば0.30.0の版出し","location":"desk","carrying":null,"visit_to":null,"updated_at":"2026-12-25T15:05:00+09:00"},
-        {"id":"architect","name":"設計","state":"waiting-approval","task":"PCO再発防止の設計が完成","next_step":"7日ルールを承認制にするかの判断","location":"desk","carrying":null,"visit_to":null},
+        {"id":"pm","name":"PM","state":"working","task":"全体試験中。通れば0.30.0を版出し","detail":"社長の決定6件を受領。版出しは承認済み・試験の合格待ち","location":"desk","carrying":null,"visit_to":null,"updated_at":"2026-12-25T17:19:00+09:00"},
+        {"id":"architect","name":"設計","state":"done","task":"PCO再発防止の設計（未実装）","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"安全直し完了（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"声の修正完了（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"書類画面の直し完了（試験のみ）","location":"desk","carrying":null,"visit_to":null},
-        {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"削除の直し完了・審査合格","detail":"版出しまで移すと7日ルールは使わない","location":"desk","carrying":null,"visit_to":null},
+        {"id":"storage-pco","name":"ストレージ/PCO","state":"idle","task":"版出し後に承認制の移動を実装","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null},
-        {"id":"qa-real-machine","name":"実機QA","state":"waiting-approval","task":"実機確認の手順が完成","next_step":"社長の実機確認をお願いします","location":"desk","carrying":null,"visit_to":null},
-        {"id":"security","name":"セキュリティ","state":"done","task":"書類画面の確認（直し2件）","location":"desk","carrying":null,"visit_to":null},
+        {"id":"qa-real-machine","name":"実機QA","state":"idle","task":"版出し後に実機確認","location":"desk","carrying":null,"visit_to":null},
+        {"id":"security","name":"セキュリティ","state":"done","task":"書類画面の再確認：合格","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"書類画面の法令確認：合格","location":"desk","carrying":null,"visit_to":null},
-        {"id":"docs-records","name":"記録・進行表","state":"done","task":"社長指示の記録","location":"desk","carrying":null,"visit_to":null},
+        {"id":"docs-records","name":"記録・進行表","state":"done","task":"社長の決定6件を記録","location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null}
     ],
-    "goal":"PCOの再発防止と、会社の書類をAlyaで読めるようにする",
-    "updated_at":  "2026-12-25T15:05:00+09:00"
+    "goal":"0.30.0の版出し待ち。次の版で承認制の移動と「戻す」の直し",
+    "updated_at":  "2026-12-25T17:19:00+09:00"
 }
