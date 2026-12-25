@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"自動化の下書き：審査合格","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":"0.31.0の版出し承認。次は0.32.0の反省室",
-    "updated_at":  "2026-12-25T18:45:00+09:00"
+    "updated_at":  "2026-12-25T18:43:00+09:00"
 }
