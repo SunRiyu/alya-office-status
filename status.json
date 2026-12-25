@@ -10,11 +10,11 @@
         {"id":"storage-pco","name":"ストレージ/PCO","state":"review","task":"削除の残り1点を直す","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"0.31.0の実機確認の手順","location":"desk","carrying":null,"visit_to":null},
-        {"id":"security","name":"セキュリティ","state":"working","task":"作業中","location":"desk","carrying":null,"visit_to":null},
+        {"id":"security","name":"セキュリティ","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"社長の承認を記録","location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"反省会の手順書を版2に","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.32.0を版出しして23:00の反省会",
-    "updated_at":  "2026-12-25T20:47:21+09:00"
+    "updated_at":  "2026-12-25T20:48:09+09:00"
 }
