@@ -12,9 +12,9 @@
         {"id":"qa-real-machine","name":"実機QA","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
-        {"id":"docs-records","name":"記録・進行表","state":"working","task":"作業中","location":"desk","carrying":null,"visit_to":null},
+        {"id":"docs-records","name":"記録・進行表","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.32.0は版出し済み。23:00に反省会",
-    "updated_at":  "2026-12-25T21:25:36+09:00"
+    "updated_at":  "2026-12-25T21:26:35+09:00"
 }
