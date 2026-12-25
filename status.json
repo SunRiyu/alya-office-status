@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"review","task":"0.31.0の全体試験（約7割）","location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"working","task":"反省室の3D設計","location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"waiting-approval","task":"反省室の設計が完成","next_step":"ノワールの立ち位置とカメラの判断","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"0.31.0の本体（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"不合格6・8の直し（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"判断待ちの表と0.31.0の画面","location":"desk","carrying":null,"visit_to":null},
@@ -13,7 +13,7 @@
         {"id":"security","name":"セキュリティ","state":"done","task":"審査：不合格、直し中","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"指示の記録","location":"desk","carrying":null,"visit_to":null},
-        {"id":"prompt-governor","name":"プロンプト統括","state":"working","task":"審査の指摘を直す","location":"desk","carrying":null,"visit_to":null}
+        {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"自動化の下書き：審査合格","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":"0.31.0の全体試験と版出しの承認",
     "updated_at":  "2026-12-25T18:36:00+09:00"
