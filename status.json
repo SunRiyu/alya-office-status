@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":"0.31.0の全体試験と版出しの承認",
-    "updated_at":  "2026-12-25T19:00:00+09:00"
+    "updated_at":  "2026-12-25T18:24:00+09:00"
 }
