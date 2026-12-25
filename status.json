@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"仕事の再開と反省会の続き","location":"desk","carrying":null,"visit_to":null,"updated_at":"2026-12-25T15:05:00+09:00"},
-        {"id":"architect","name":"設計","state":"working","task":"PCOの再発防止の設計","location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"waiting-approval","task":"PCO再発防止の設計が完成","next_step":"7日ルールを承認制にするかの判断","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"書類画面の裏側（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"声の修正完了（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"書類を読む画面","location":"desk","carrying":null,"visit_to":null},
@@ -12,7 +12,7 @@
         {"id":"qa-real-machine","name":"実機QA","state":"waiting-approval","task":"実機確認の手順が完成","next_step":"社長の実機確認をお願いします","location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null},
-        {"id":"docs-records","name":"記録・進行表","state":"working","task":"社長指示の記録","location":"desk","carrying":null,"visit_to":null},
+        {"id":"docs-records","name":"記録・進行表","state":"done","task":"社長指示の記録","location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":"PCOの再発防止と、会社の書類をAlyaで読めるようにする",
