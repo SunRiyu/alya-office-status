@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"0.33.0の仕事を割り振り","location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"working","task":"作業中","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.33.0：戻すの直しと後回しの仕事",
-    "updated_at":  "2026-12-25T21:36:33+09:00"
+    "updated_at":  "2026-12-25T21:40:58+09:00"
 }
