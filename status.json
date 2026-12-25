@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"review","task":"担当の直しを待って確認","location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"idle","task":"関係者の設計は中断中","location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"waiting-approval","task":"関係者の設計が完成","next_step":"場所・版・入力文の判断","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"0.31.0の本体（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"working","task":"声を待つ上限を20秒に","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"整理中の表示（試験のみ）","location":"desk","carrying":null,"visit_to":null},
