@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"進行中の仕事を管理中","location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"working","task":"投資アプリの工程表を作成","location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"done","task":"投資アプリの工程表を作成","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"依頼文の名称を「音楽」に直す","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"進行中ボードと色の画面","location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"引き継ぎを作成中","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.0：看板・色・検索・音楽",
-    "updated_at":  "2026-12-26T00:04:33+09:00"
+    "updated_at":  "2026-12-26T00:05:18+09:00"
 }
