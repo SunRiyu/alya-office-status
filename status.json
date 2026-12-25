@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"waiting-approval","task":"英韓の声の判断をお願い","next_step":"止めるか残すか","location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"working","task":"開いた形跡の確かめ方を設計","location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"waiting-approval","task":"開いた形跡の案ができた","next_step":"案Aで進めるかの判断","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"反省会ボタンの本体を作る","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"waiting-approval","task":"声の直し完了（試験のみ）","next_step":"英韓の声の設定の判断","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"反省室と関係者の席を作る","location":"desk","carrying":null,"visit_to":null},
