@@ -10,7 +10,7 @@
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"指摘4点を直した（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"0.31.0の実機確認の手順","location":"desk","carrying":null,"visit_to":null},
-        {"id":"security","name":"セキュリティ","state":"working","task":"3Dの開始ボタンを再審査","location":"desk","carrying":null,"visit_to":null},
+        {"id":"security","name":"セキュリティ","state":"done","task":"開始ボタンの再審査：合格","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"最小の手引きを作成","location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"反省会の手順書を版2に","location":"desk","carrying":null,"visit_to":null}
