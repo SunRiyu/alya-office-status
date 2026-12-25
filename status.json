@@ -5,7 +5,7 @@
         {"id":"pm","name":"PM","state":"review","task":"担当の直しを待って確認","location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"依頼の届け先の設計（承認済み）","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"反省会ボタンの本体を作る","location":"desk","carrying":null,"visit_to":null},
-        {"id":"voice-dev","name":"音声・会話","state":"working","task":"声を待つ上限を20秒に","location":"desk","carrying":null,"visit_to":null},
+        {"id":"voice-dev","name":"音声・会話","state":"waiting-approval","task":"声の直し完了（試験のみ）","next_step":"英韓の声の設定の判断","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"反省室と関係者の席を作る","location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"開いただけのファイル（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
