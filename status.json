@@ -5,7 +5,7 @@
         {"id":"pm","name":"PM","state":"working","task":"0.32.0の版出しを準備","location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"開いた形跡の設計（承認済み）","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"ボタンの指摘を直した（試験のみ）","location":"desk","carrying":null,"visit_to":null},
-        {"id":"voice-dev","name":"音声・会話","state":"done","task":"通知音を実装（試験のみ）","location":"desk","carrying":null,"visit_to":null},
+        {"id":"voice-dev","name":"音声・会話","state":"working","task":"作業中","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"消す一覧の画面（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"review","task":"削除の残り1点を直す","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"review","task":"作業終了","location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"反省会の手順書を版2に","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.32.0を版出しして23:00の反省会",
-    "updated_at":  "2026-12-25T20:48:09+09:00"
+    "updated_at":  "2026-12-25T21:12:21+09:00"
 }
