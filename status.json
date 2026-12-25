@@ -2,8 +2,8 @@
     "_note":  "これは雛形です。PMが割り振り・状態変化・完了・承認依頼のたびに更新します。連携で情報を渡すときは visit_to（相手のid）と carrying（渡すものの短い名前）を書き、渡し終えたら両方 null に戻します。location は desk / visiting / returning。鍵や秘密の値は絶対に書かないでください。taskは吹き出しに出るので短く書いてください。",
     "company":  "Alya開発会社",
     "employees":  [
-        {"id":"pm","name":"PM","state":"review","task":"全体試験は合格。分野の報告を待つ","detail":"1040件合格・省略1件（試験のみ）。版出しは承認済み","location":"desk","carrying":null,"visit_to":null,"updated_at":"2026-12-25T17:45:00+09:00"},
-        {"id":"architect","name":"設計","state":"done","task":"次の版の実装仕様","location":"desk","carrying":null,"visit_to":null},
+        {"id":"pm","name":"PM","state":"waiting-approval","task":"0.30.0は試験合格。版出し前","next_step":"D:を安全に外して「外した」と送る","detail":"1040件合格・省略1件（試験のみ）","location":"desk","carrying":null,"visit_to":null,"updated_at":"2026-12-25T17:45:00+09:00"},
+        {"id":"architect","name":"設計","state":"working","task":"反省会ボタンと3Dの設計","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"本体の分野の試験","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"working","task":"声の分野の試験","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"idle","task":"次に画面の分野の試験","location":"desk","carrying":null,"visit_to":null},
