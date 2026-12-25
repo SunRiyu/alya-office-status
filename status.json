@@ -5,7 +5,7 @@
         {"id":"pm","name":"PM","state":"working","task":"進行中の仕事を管理中","location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"進行中ボードの読み口","location":"desk","carrying":null,"visit_to":null},
-        {"id":"voice-dev","name":"音声・会話","state":"working","task":"作業中","location":"desk","carrying":null,"visit_to":null},
+        {"id":"voice-dev","name":"音声・会話","state":"working","task":"声の試験の原因調べ","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"進行中ボードと色の画面","location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
