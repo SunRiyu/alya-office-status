@@ -9,7 +9,7 @@
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"判断待ちの表と0.31.0の画面","location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"承認制と戻すの直し（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
-        {"id":"qa-real-machine","name":"実機QA","state":"idle","task":"版出し後の確認待ち","location":"desk","carrying":null,"visit_to":null},
+        {"id":"qa-real-machine","name":"実機QA","state":"working","task":"0.31.0の実機確認の手順","location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"working","task":"ノワール自動化の審査","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"指示の記録","location":"desk","carrying":null,"visit_to":null},
