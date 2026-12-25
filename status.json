@@ -6,7 +6,7 @@
         {"id":"architect","name":"設計","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"working","task":"声の代用をやめる修正","location":"desk","carrying":null,"visit_to":null},
-        {"id":"ui-dev","name":"画面・UI","state":"working","task":"読めません表示と3D確認","location":"desk","carrying":null,"visit_to":null},
+        {"id":"ui-dev","name":"画面・UI","state":"done","task":"表示の直し完了（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"working","task":"削除まわりの試験","detail":"移すと7日ルールはまだ使わない","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"waiting-approval","task":"実機確認の手順が完成","next_step":"社長の実機確認をお願いします","location":"desk","carrying":null,"visit_to":null},
