@@ -10,10 +10,10 @@
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"承認制と戻すの直し（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"0.31.0の実機確認の手順","location":"desk","carrying":null,"visit_to":null},
-        {"id":"security","name":"セキュリティ","state":"done","task":"削除と自動化の審査：合格","location":"desk","carrying":null,"visit_to":null},
+        {"id":"security","name":"セキュリティ","state":"working","task":"状態フックの下書きを審査","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"表示の不具合の原因を記録","location":"desk","carrying":null,"visit_to":null},
-        {"id":"prompt-governor","name":"プロンプト統括","state":"working","task":"状態を自動で変える仕組みの下書き","location":"desk","carrying":null,"visit_to":null}
+        {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"状態を自動で変える仕組みの下書き","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":"0.31.0の版出し承認。次は0.32.0の反省室",
     "updated_at":  "2026-12-25T18:43:00+09:00"
