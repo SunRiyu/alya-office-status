@@ -4,9 +4,9 @@
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"仕事の再開と反省会の続き","location":"desk","carrying":null,"visit_to":null,"updated_at":"2026-12-25T15:05:00+09:00"},
         {"id":"architect","name":"設計","state":"waiting-approval","task":"PCO再発防止の設計が完成","next_step":"7日ルールを承認制にするかの判断","location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"working","task":"書類画面の裏側の安全直し","location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"done","task":"安全直し完了（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"声の修正完了（試験のみ）","location":"desk","carrying":null,"visit_to":null},
-        {"id":"ui-dev","name":"画面・UI","state":"working","task":"URLを文字表示にする","location":"desk","carrying":null,"visit_to":null},
+        {"id":"ui-dev","name":"画面・UI","state":"done","task":"書類画面の直し完了（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"削除の直し完了・審査合格","detail":"版出しまで移すと7日ルールは使わない","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"待機","location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"waiting-approval","task":"実機確認の手順が完成","next_step":"社長の実機確認をお願いします","location":"desk","carrying":null,"visit_to":null},
