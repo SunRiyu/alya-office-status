@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"review","task":"担当の直しを待って確認","location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"waiting-approval","task":"関係者の設計が完成","next_step":"場所・版・入力文の判断","location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"working","task":"依頼の届け先の直し方を設計","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"0.31.0の本体（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"working","task":"声を待つ上限を20秒に","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"整理中の表示（試験のみ）","location":"desk","carrying":null,"visit_to":null},
@@ -12,7 +12,7 @@
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"0.31.0の実機確認の手順","location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"done","task":"状態フックの再審査：合格","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"関係する仕事なし","location":"desk","carrying":null,"visit_to":null},
-        {"id":"docs-records","name":"記録・進行表","state":"done","task":"社長の判断3件を記録","location":"desk","carrying":null,"visit_to":null},
+        {"id":"docs-records","name":"記録・進行表","state":"working","task":"社長の回答を記録","location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"状態フックの直し","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":"0.31.0の版出し承認。次は0.32.0の反省室",
