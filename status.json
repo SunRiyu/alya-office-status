@@ -4,7 +4,7 @@
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"投資ノートの進行","location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"working","task":"作業中","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"声の試験の原因調べ","location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"投資ノート工程1の画面","location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"引き継ぎを作成中","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.0：看板・色・検索・音楽",
-    "updated_at":  "2026-12-26T02:59:51+09:00"
+    "updated_at":  "2026-12-26T03:00:51+09:00"
 }
