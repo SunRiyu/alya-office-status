@@ -2,7 +2,7 @@
     "_note":  "これは雛形です。PMが割り振り・状態変化・完了・承認依頼のたびに更新します。連携で情報を渡すときは visit_to（相手のid）と carrying（渡すものの短い名前）を書き、渡し終えたら両方 null に戻します。location は desk / visiting / returning。鍵や秘密の値は絶対に書かないでください。taskは吹き出しに出るので短く書いてください。",
     "company":  "Alya開発会社",
     "employees":  [
-        {"id":"pm","name":"PM","state":"working","task":"状態が自動で変わる仕組みの確認","next_step":"0.31.0の実機確認もお願いします","location":"desk","carrying":null,"visit_to":null},
+        {"id":"pm","name":"PM","state":"waiting-approval","task":"自動更新の準備ができました","next_step":"コピーの実行と0.31.0の実機確認","location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"反省室の設計（回答済み）","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"0.31.0の本体（試験のみ）","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"不合格6・8の直し（試験のみ）","location":"desk","carrying":null,"visit_to":null},
