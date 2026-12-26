@@ -10,11 +10,11 @@
         {"id":"storage-pco","name":"ストレージ/PCO","state":"waiting-approval","task":"社長の調査スクリプト実行待ち","next_step":"社長がPowerShellで調査を1回実行する","progress":50,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"定期連絡の裏側が完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"実機確認の手順書を発行","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"security","name":"セキュリティ","state":"working","task":"伏せ字の札の安全確認","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"security","name":"セキュリティ","state":"done","task":"伏せ字の札の安全確認","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"3Dの手分けの指示書（下書き）が完成","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.2を版出し済み。実機確認を待つ",
-    "updated_at":  "2026-12-26T15:42:27+09:00"
+    "updated_at":  "2026-12-26T15:43:59+09:00"
 }
