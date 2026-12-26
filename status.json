@@ -2,11 +2,11 @@
     "_note":  "これは雛形です。PMが割り振り・状態変化・完了・承認依頼のたびに更新します。連携で情報を渡すときは visit_to（相手のid）と carrying（渡すものの短い名前）を書き、渡し終えたら両方 null に戻します。location は desk / visiting / returning。鍵や秘密の値は絶対に書かないでください。taskは吹き出しに出るので短く書いてください。",
     "company":  "Alya開発会社",
     "employees":  [
-        {"id":"pm","name":"PM","state":"working","task":"4人の再開と検品","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"pm","name":"PM","state":"working","task":"検品と割り振り","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"waiting-approval","task":"ハッカー自動送信の承認方法","next_step":"送信の承認・1日の上限・確認間隔を決める","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"伏せ字の必須6件を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：抑揚が変わらない原因を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"ui-dev","name":"画面・UI","state":"working","task":"3Dの第5段（体）","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"ui-dev","name":"画面・UI","state":"working","task":"3Dの第6段（服）","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"waiting-approval","task":"認証の画面確認をお願い","next_step":"一覧の第2節の順に画面で認証状態を確認する","progress":50,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"ハッカーへの調査依頼文","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：実機確認の手順書を発行","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"続き：3Dの手分けの指示書（下書き）が完成","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "3Dを第11段まで終えて0.34.3を版出し",
-    "updated_at":  "2026-12-26T17:41:17+09:00"
+    "updated_at":  "2026-12-26T17:45:00+09:00"
 }
