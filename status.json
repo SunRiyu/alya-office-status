@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"4人の再開と検品","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"done","task":"続き：ハッカー自動連絡の設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"waiting-approval","task":"ハッカー自動送信の承認方法","next_step":"送信の承認・1日の上限・確認間隔を決める","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"伏せ字の必須6件を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：抑揚が変わらない原因を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"3Dの第5段（体）","progress":0,"location":"desk","carrying":null,"visit_to":null},
