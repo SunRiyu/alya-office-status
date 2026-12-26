@@ -2,11 +2,11 @@
     "_note":  "これは雛形です。PMが割り振り・状態変化・完了・承認依頼のたびに更新します。連携で情報を渡すときは visit_to（相手のid）と carrying（渡すものの短い名前）を書き、渡し終えたら両方 null に戻します。location は desk / visiting / returning。鍵や秘密の値は絶対に書かないでください。taskは吹き出しに出るので短く書いてください。",
     "company":  "Alya開発会社",
     "employees":  [
-        {"id":"pm","name":"PM","state":"waiting-approval","task":"顔の直しを見てください","next_step":"写真 face-versions-1.png を見て、良いか直す所を言う","progress":50,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"pm","name":"PM","state":"working","task":"顔の2回目の直しの進行","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"ハッカー自動連絡の設計","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"安全確認の指摘を直している","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：抑揚が変わらない原因を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"ui-dev","name":"画面・UI","state":"working","task":"3Dの第5段（体）","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"ui-dev","name":"画面・UI","state":"working","task":"骨格の資料で顔と体を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"waiting-approval","task":"認証の画面確認をお願い","next_step":"一覧の第2節の順に画面で認証状態を確認する","progress":50,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"ハッカーへの調査依頼文","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：実機確認の手順書を発行","progress":100,"location":"desk","carrying":null,"visit_to":null},
