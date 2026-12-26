@@ -10,11 +10,11 @@
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"大きさ違いは消さないよう直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"working","task":"直した分の再試験","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"security","name":"セキュリティ","state":"working","task":"画像と削除の再審査","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"security","name":"セキュリティ","state":"done","task":"画像と削除の再審査","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "総点検の指摘を直して次の版を出す",
-    "updated_at":  "2026-12-27T08:22:00+09:00"
+    "updated_at":  "2026-12-27T08:22:32+09:00"
 }
