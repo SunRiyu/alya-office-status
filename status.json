@@ -3,18 +3,18 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"done","task":"0.34.2の版出しが完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"done","task":"続き：3Dの手分けの案が完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"working","task":"続き：3Dの手分けの案が完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"伏せ字の札と帳のD:移行","progress":40,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：抑揚が変わらない原因を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"ui-dev","name":"画面・UI","state":"done","task":"続き：手分けの指示書3本の点検が完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"voice-dev","name":"音声・会話","state":"working","task":"続き：抑揚が変わらない原因を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"ui-dev","name":"画面・UI","state":"working","task":"続き：手分けの指示書3本の点検が完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"3Dの試験を流す（指示書2）","next_step":"社長がPowerShellで調査を1回実行する","progress":50,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"sync-dev","name":"知識同期","state":"done","task":"指示書1の書き写しが完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：実機確認の手順書を発行","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"security","name":"セキュリティ","state":"done","task":"続き：伏せ字の確認は不合格。直し待ち","progress":50,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"sync-dev","name":"知識同期","state":"working","task":"続き：指示書1の書き写しが完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"qa-real-machine","name":"実機QA","state":"working","task":"続き：実機確認の手順書を発行","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"security","name":"セキュリティ","state":"working","task":"続き：伏せ字の確認は不合格。直し待ち","progress":50,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"続き：3Dの手分けの指示書（下書き）が完成","progress":100,"location":"desk","carrying":null,"visit_to":null}
+        {"id":"prompt-governor","name":"プロンプト統括","state":"working","task":"続き：3Dの手分けの指示書（下書き）が完成","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.2を版出し済み。実機確認を待つ",
-    "updated_at":  "2026-12-26T15:51:29+09:00"
+    "updated_at":  "2026-12-26T15:53:38+09:00"
 }
