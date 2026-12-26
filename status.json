@@ -8,7 +8,7 @@
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：抑揚が変わらない原因を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"帳の画面の説明文を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"waiting-approval","task":"社長の調査スクリプト実行待ち","next_step":"社長がPowerShellで調査を1回実行する","progress":50,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"sync-dev","name":"知識同期","state":"done","task":"3Dの写真の確認表（指示書3）","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"sync-dev","name":"知識同期","state":"done","task":"3Dの写真の確認表が完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：実機確認の手順書を発行","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"done","task":"帳の移行と定期連絡の安全確認","progress":50,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
