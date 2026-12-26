@@ -4,7 +4,7 @@
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"0.34.2の版出しを進行","progress":10,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"会話で発音を教える機能の設計が完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"working","task":"0.34.2の版出し前の全体試験","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"done","task":"0.34.2の版出し前の全体試験","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"抑揚の直しが完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"3Dの第2段と％の直しが完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.2：抑揚の直しと3Dの第2段",
-    "updated_at":  "2026-12-26T13:39:00+09:00"
+    "updated_at":  "2026-12-26T14:06:53+09:00"
 }
