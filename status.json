@@ -5,7 +5,7 @@
         {"id":"pm","name":"PM","state":"working","task":"総点検の指摘の直しを進行","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"iPhoneの人物の画像の設計","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"保存失敗の直しとiPhoneの画像","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"voice-dev","name":"音声・会話","state":"working","task":"声の試験の不合格を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"voice-dev","name":"音声・会話","state":"done","task":"声の試験の不合格を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"iPhoneの画像と3Dの枠の直し","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"working","task":"大きさ違いは消さない直し","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "総点検の指摘を直して次の版を出す",
-    "updated_at":  "2026-12-27T08:20:00+09:00"
+    "updated_at":  "2026-12-27T08:20:06+09:00"
 }
