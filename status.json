@@ -10,11 +10,11 @@
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"3Dの試験を流す（指示書2）","next_step":"社長がPowerShellで調査を1回実行する","progress":50,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"続き：指示書1の書き写しが完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：実機確認の手順書を発行","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"security","name":"セキュリティ","state":"working","task":"帳の移行と定期連絡の安全確認","progress":50,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"security","name":"セキュリティ","state":"done","task":"帳の移行と定期連絡の安全確認","progress":50,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"working","task":"記録・進行表の作業","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"続き：3Dの手分けの指示書（下書き）が完成","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.2を版出し済み。実機確認を待つ",
-    "updated_at":  "2026-12-26T15:57:06+09:00"
+    "updated_at":  "2026-12-26T15:57:46+09:00"
 }
