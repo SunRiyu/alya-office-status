@@ -9,12 +9,12 @@
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"3Dオフィスが消えた原因の調査","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"移動と削除の不具合を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"qa-real-machine","name":"実機QA","state":"working","task":"直した所の試験","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"qa-real-machine","name":"実機QA","state":"done","task":"直した所の試験","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"done","task":"移動と削除の安全審査","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "総点検の指摘を直して次の版を出す",
-    "updated_at":  "2026-12-27T08:12:34+09:00"
+    "updated_at":  "2026-12-27T08:18:52+09:00"
 }
