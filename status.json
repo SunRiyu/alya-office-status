@@ -6,7 +6,7 @@
         {"id":"architect","name":"設計","state":"done","task":"会話で発音を教える機能の設計が完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"全体試験が合格","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"抑揚の直しが完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"ui-dev","name":"画面・UI","state":"working","task":"3Dの第4段（髪、全13段）","progress":23,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"ui-dev","name":"画面・UI","state":"done","task":"3Dの第4段（髪、全13段）","progress":23,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"実機確認の手順書を発行","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.2を版出し済み。実機確認を待つ",
-    "updated_at":  "2026-12-26T14:36:54+09:00"
+    "updated_at":  "2026-12-26T14:41:00+09:00"
 }
