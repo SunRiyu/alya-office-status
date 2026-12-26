@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"総点検の指摘の直しを進行","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"working","task":"iPhoneの人物の画像の設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"done","task":"iPhoneの人物の画像の設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"知らせと窓の不具合を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"声と通知音の不具合を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"iPhoneの返事が出ない直し","progress":0,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "総点検の指摘を直して次の版を出す",
-    "updated_at":  "2026-12-27T07:42:43+09:00"
+    "updated_at":  "2026-12-27T07:43:11+09:00"
 }
