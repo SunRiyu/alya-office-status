@@ -4,7 +4,7 @@
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"0.34.1の版出しを進行","progress":72,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"伏せ字の札の設計が完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"working","task":"0.34.1の版出し前の全体試験","progress":28,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"done","task":"0.34.1の版出し前の全体試験","progress":28,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"次の作業の欄と自己紹介が完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"完了","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.1：伏せ字の直しと人物情報集",
-    "updated_at":  "2026-12-26T12:07:00+09:00"
+    "updated_at":  "2026-12-26T12:24:55+09:00"
 }
