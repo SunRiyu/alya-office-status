@@ -9,12 +9,12 @@
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"学習ホームの検索と次の作業の欄","location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
-        {"id":"qa-real-machine","name":"実機QA","state":"working","task":"実機確認の手順書を作る","location":"desk","carrying":null,"visit_to":null},
+        {"id":"qa-real-machine","name":"実機QA","state":"done","task":"実機確認の手順書を作る","location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"working","task":"作業中","location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.0：看板・色・検索・音楽",
-    "updated_at":  "2026-12-26T11:34:57+09:00"
+    "updated_at":  "2026-12-26T11:36:59+09:00"
 }
