@@ -6,7 +6,7 @@
         {"id":"architect","name":"設計","state":"done","task":"ハッカー自動連絡の設計","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"伏せ字を速くする","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：抑揚が変わらない原因を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"ui-dev","name":"画面・UI","state":"working","task":"3Dの第7段（男性前半）","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"ui-dev","name":"画面・UI","state":"done","task":"3Dの第7段（男性前半）","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"waiting-approval","task":"認証の画面確認をお願い","next_step":"一覧の第2節の順に画面で認証状態を確認する","progress":50,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"ハッカーへの調査依頼文","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：実機確認の手順書を発行","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"続き：3Dの手分けの指示書（下書き）が完成","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "3Dを第11段まで終えて0.34.3を版出し",
-    "updated_at":  "2026-12-26T18:08:25+09:00"
+    "updated_at":  "2026-12-26T18:21:18+09:00"
 }
