@@ -2,7 +2,7 @@
     "_note":  "これは雛形です。PMが割り振り・状態変化・完了・承認依頼のたびに更新します。連携で情報を渡すときは visit_to（相手のid）と carrying（渡すものの短い名前）を書き、渡し終えたら両方 null に戻します。location は desk / visiting / returning。鍵や秘密の値は絶対に書かないでください。taskは吹き出しに出るので短く書いてください。",
     "company":  "Alya開発会社",
     "employees":  [
-        {"id":"pm","name":"PM","state":"working","task":"版出しの準備（控えを整理から外す）","location":"desk","carrying":null,"visit_to":null},
+        {"id":"pm","name":"PM","state":"working","task":"0.34.0を版出し済み。3D作り直しを管理","location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"working","task":"3Dの社員の作り直しの設計","location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"全体試験と0.34.0の版出し","location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"完了","location":"desk","carrying":null,"visit_to":null},
