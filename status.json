@@ -3,11 +3,11 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"waiting-approval","task":"0.34.7の実機確認をお願い","next_step":"版の表示、iPhoneの顔と反省会、3Dの掲示板を確かめる","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"working","task":"続き：反省会と壁のボードの設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"done","task":"続き：反省会と壁のボードの設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"通知音が1回しか鳴らない直し","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：読み上げの不合格を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"続き：壁の進行中ボード","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"storage-pco","name":"ストレージ/PCO","state":"working","task":"続き：残っていた低い指摘の直し","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"続き：残っていた低い指摘の直し","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"続き：Алияへの依頼文づくり","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：0.34.7の全体試験","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"done","task":"続き：0.34.7の版出し前の安全審査","progress":0,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"完了","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.7の実機確認",
-    "updated_at":  "2026-12-27T20:06:08+09:00"
+    "updated_at":  "2026-12-27T20:06:14+09:00"
 }
