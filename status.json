@@ -3,11 +3,11 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"waiting-approval","task":"0.34.6の実機確認をお願い","next_step":"版の表示、iPhoneの人物の画像、3Dオフィスを確かめる","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"done","task":"試験やり直しを減らす案","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"done","task":"0.34.6の版出し","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"working","task":"反省会と壁のボードの設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"working","task":"新しい顔と髪を版に入れる準備","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"読み上げの不合格を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"ui-dev","name":"画面・UI","state":"done","task":"iPhoneの画像と3Dの枠を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"報告書と依頼文の整理","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"ui-dev","name":"画面・UI","state":"working","task":"iPhoneの顔と人物一覧","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"storage-pco","name":"ストレージ/PCO","state":"working","task":"残っていた低い指摘の直し","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"ハッカーへの論文の依頼文","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"全体試験","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"done","task":"伏せ字の直しの審査は合格","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.6の実機確認と、試験やり直しを減らす案",
-    "updated_at":  "2026-12-27T17:18:19+09:00"
+    "updated_at":  "2026-12-27T17:39:46+09:00"
 }
