@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"waiting-approval","task":"反省会の判断4点をお願い","next_step":"版の停止条件、依頼の上限、個人情報の写し、画面の幅と倍率","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"done","task":"続き：反省会と壁のボードの設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"working","task":"ハッカーの返事をまとめる","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"通知音が1回しか鳴らない直し","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：読み上げの不合格を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"続き：壁の進行中ボード","progress":100,"location":"desk","carrying":null,"visit_to":null},
