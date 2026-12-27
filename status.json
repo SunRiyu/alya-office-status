@@ -4,7 +4,7 @@
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"0.34.7の版づくりを進行","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"反省会と壁のボードの設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"working","task":"版の番号を0.34.7に","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"done","task":"版の番号を0.34.7に","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"読み上げの不合格を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"壁の進行中ボード","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"残っていた低い指摘の直し","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"idle","task":"待機","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.7の版出し",
-    "updated_at":  "2026-12-27T18:09:04+09:00"
+    "updated_at":  "2026-12-27T18:09:10+09:00"
 }
