@@ -4,7 +4,7 @@
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"プロデューサー機能を作る","next_step":"社長へ（朝）: 未決定の点と、設定の使うAIを試験用に","progress":5,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"ハッカーの返事をまとめる","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"done","task":"続き：通知音が1回しか鳴らない直し","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"working","task":"続き：通知音が1回しか鳴らない直し","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：読み上げの不合格を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"停止の知らせ方の振り返り","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"続き：残っていた低い指摘の直し","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"博識資料の調査依頼12件","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "プロデューサーAIの調査",
-    "updated_at":  "2026-12-29T00:25:44+09:00"
+    "updated_at":  "2026-12-29T00:26:04+09:00"
 }
