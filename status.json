@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"waiting-approval","task":"使うAIを試験用にして","next_step":"社長へ: 伏せ字の期限切れのため設定の使うAIを試験用に。ほかに反省会の判断4点","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"working","task":"開発日の順番表を作る","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"done","task":"開発日の順番表を作る","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"通知音が1回しか鳴らない直し","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：読み上げの不合格を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"停止の知らせ方の振り返り","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"博識資料の調査依頼12件","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.34.7の実機確認",
-    "updated_at":  "2026-12-28T21:53:00+09:00"
+    "updated_at":  "2026-12-28T21:52:12+09:00"
 }
