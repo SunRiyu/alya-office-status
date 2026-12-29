@@ -2,8 +2,8 @@
     "_note":  "これは雛形です。PMが割り振り・状態変化・完了・承認依頼のたびに更新します。連携で情報を渡すときは visit_to（相手のid）と carrying（渡すものの短い名前）を書き、渡し終えたら両方 null に戻します。location は desk / visiting / returning。鍵や秘密の値は絶対に書かないでください。taskは吹き出しに出るので短く書いてください。",
     "company":  "Alya開発会社",
     "employees":  [
-        {"id":"pm","name":"PM","state":"working","task":"投資の調査を割り振り","progress":20,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"working","task":"投資の成功研究と式を調べる","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"pm","name":"PM","state":"waiting-approval","task":"投資部門の進め方の確認","next_step":"社長へ: 学習と記録だけの形で進めるか、口座は株と暗号資産のどちらを先にするか","progress":60,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"done","task":"投資の成功研究と式を調べる","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"0.34.8の版出し（全体試験は合格）","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：読み上げの不合格を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"停止の知らせ方の振り返り","progress":100,"location":"desk","carrying":null,"visit_to":null},
