@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"waiting-approval","task":"TOEIC設計の質問（第2組）の回答待ち","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"done","task":"TOEICプロデューサーの現状調査","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"working","task":"TOEICノルマ再計算の短い仕様","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"不合格1件の直し完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：読み上げの不合格を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"画面の仕上げ：試験17件合格","progress":100,"location":"desk","carrying":null,"visit_to":null},
