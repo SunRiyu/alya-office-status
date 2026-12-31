@@ -13,7 +13,7 @@
         {"id":"security","name":"セキュリティ","state":"done","task":"TOEICの日付の直し：合格","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"投資口座と法律を確認","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"working","task":"01-03の順番表を作り直す","progress":10,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"スキル9本に試す場面を足す","progress":10,"location":"desk","carrying":null,"visit_to":null}
+        {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"スキル9本に試す場面を足した","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "次の版: iPhoneで記録・閲覧、脱落と順位",
     "updated_at":  "2026-12-31T22:35:55+09:00"
