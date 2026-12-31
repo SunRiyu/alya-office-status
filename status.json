@@ -4,7 +4,7 @@
     "employees":  [
         {"id":"pm","name":"PM","state":"done","task":"順番表・スキル・顔の試作が出た","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"キャラ枠の差し替えの設計","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"working","task":"キャラ枠に新しい Alya を入れる","progress":5,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"done","task":"キャラ枠に新しい Alya を入れる","progress":5,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：読み上げの不合格を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"idle","task":"切り出しは中止（社長指示）","progress":10,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"移動の後の確かめ方を調べた","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"スキル9本に試す場面を足した","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "次の版: iPhoneで記録・閲覧、脱落と順位",
-    "updated_at":  "2027-01-01T01:04:33+09:00"
+    "updated_at":  "2027-01-01T01:22:10+09:00"
 }
