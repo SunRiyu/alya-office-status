@@ -6,7 +6,7 @@
         {"id":"architect","name":"設計","state":"done","task":"顔と動きの試作の短い仕様","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"0.36.1の全体試験と版出し","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：読み上げの不合格を直した","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"ui-dev","name":"画面・UI","state":"waiting-approval","task":"直した動きを社長が見る","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"ui-dev","name":"画面・UI","state":"working","task":"Alyaが喋る仕組みを作る","progress":10,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"移動の後の確かめ方を調べた","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"同期停止の振り返り","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：0.34.7の全体試験","progress":100,"location":"desk","carrying":null,"visit_to":null},
