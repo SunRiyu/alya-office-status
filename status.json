@@ -12,7 +12,7 @@
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：0.34.7の全体試験","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"done","task":"TOEIC版の安全審査：合格","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"投資口座と法律を確認","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"docs-records","name":"記録・進行表","state":"done","task":"博識の資料づくり（5〜12件目）","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"docs-records","name":"記録・進行表","state":"working","task":"01-03の順番表を最新にする","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"博識資料の調査依頼12件","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "次の版: iPhoneで記録・閲覧、脱落と順位",
