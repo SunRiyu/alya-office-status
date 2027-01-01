@@ -8,7 +8,7 @@
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"声と口の動きを合わせる","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"キャラをリアルにする改良","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"高専フォルダーをD:へ移した","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"sync-dev","name":"知識同期","state":"working","task":"AI分担の一式を仕上げる","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"sync-dev","name":"知識同期","state":"done","task":"AI分担の一式を仕上げる","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：0.34.7の全体試験","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"done","task":"0.37.0 の安全の確認：合格","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"投資口座と法律を確認","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"スキル9本に試す場面を足した","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "夜の大型アップデート（キャラをリアルに）",
-    "updated_at":  "2027-01-02T00:07:34+09:00"
+    "updated_at":  "2027-01-02T00:09:12+09:00"
 }
