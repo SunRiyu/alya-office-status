@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"夜の大型アップデートの進行","progress":5,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"working","task":"滑らかな動きと壁紙連携の設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"done","task":"滑らかな動きと壁紙連携の設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"今夜の直しが完了","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"声と口の動きを合わせる","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"キャラの改良が完了（実機は未確認）","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"スキル9本に試す場面を足した","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "夜の大型アップデート（キャラをリアルに）",
-    "updated_at":  "2027-01-02T00:22:35+09:00"
+    "updated_at":  "2027-01-02T00:42:50+09:00"
 }
