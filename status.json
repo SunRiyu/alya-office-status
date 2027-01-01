@@ -8,7 +8,7 @@
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"声と口の動きを合わせる","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"idle","task":"切り出しは中止（社長指示）","progress":10,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"移動の後の確かめ方を調べた","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"sync-dev","name":"知識同期","state":"working","task":"見張りの案を偽の命令で試す","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"sync-dev","name":"知識同期","state":"done","task":"見張りの案を偽の命令で試す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"続き：0.34.7の全体試験","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"done","task":"0.37.0 の安全の確認：合格","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"投資口座と法律を確認","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"スキル9本に試す場面を足した","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.37.2: Alyaの動きを滑らかに",
-    "updated_at":  "2027-01-01T11:20:17+09:00"
+    "updated_at":  "2027-01-01T11:35:50+09:00"
 }
