@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"夜の大型アップデートの進行","progress":5,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"done","task":"小型PCの比較が完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"working","task":"iPhoneのゲームを楽しくする設計","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"記録の不具合とTOEICの順番","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"working","task":"会社の3D人物の顔を当てる","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"キャラの不具合・漫符・首かしげ","progress":0,"location":"desk","carrying":null,"visit_to":null},
