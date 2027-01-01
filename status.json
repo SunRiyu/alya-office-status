@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"動きを滑らかにする直しを進行","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"done","task":"キャラ枠の差し替えの設計","progress":100,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"working","task":"他社AIとの分担を調査","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"コマ送りの動きを直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"声と口の動きを合わせる","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"idle","task":"切り出しは中止（社長指示）","progress":10,"location":"desk","carrying":null,"visit_to":null},
