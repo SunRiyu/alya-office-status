@@ -4,7 +4,7 @@
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"夜の大型アップデートの進行","progress":5,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"working","task":"ゲームの物語とルールを書く","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"working","task":"記録の不具合とTOEICの順番","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"done","task":"記録の不具合とTOEICの順番","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"working","task":"会社の3D人物の顔を当てる","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"キャラの不具合・漫符・首かしげ","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"高専フォルダーをD:へ移した","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"スキル9本に試す場面を足した","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "夜の大型アップデート（キャラをリアルに）",
-    "updated_at":  "2027-01-02T01:14:58+09:00"
+    "updated_at":  "2027-01-02T01:19:20+09:00"
 }
