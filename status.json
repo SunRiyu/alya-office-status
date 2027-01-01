@@ -4,7 +4,7 @@
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"Alyaの見た目の直しを進行","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"キャラ枠の差し替えの設計","progress":100,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"working","task":"輪郭の光と視線を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"done","task":"輪郭の光と視線を直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"声と口の動きを合わせる","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"idle","task":"切り出しは中止（社長指示）","progress":10,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"移動の後の確かめ方を調べた","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"スキル9本に試す場面を足した","progress":100,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "0.37.1: Alyaの不自然さを直す",
-    "updated_at":  "2027-01-01T09:59:00+09:00"
+    "updated_at":  "2027-01-01T10:12:48+09:00"
 }
