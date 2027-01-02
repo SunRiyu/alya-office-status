@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"社長の返事を記録して割り振り","next_step":"社長に、版の指紋の別案と「移す」の対象を確かめる","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"working","task":"版の指紋の別の案","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"done","task":"版の指紋の別の案","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"安全の直し1〜3を当てる","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：吹き出しの自分の言葉を伏せ字に","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"waiting-approval","task":"男性の横顔を写真で見てもらう","next_step":"社長に、横顔の写真の良し悪しを決めてほしい","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"スキルの試しと依頼文の点検案","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "夜の大型アップデート（キャラをリアルに）",
-    "updated_at":  "2027-01-02T11:25:17+09:00"
+    "updated_at":  "2027-01-02T11:35:28+09:00"
 }
