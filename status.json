@@ -10,11 +10,11 @@
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"移動の後の確かめ方を調べる","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"同期停止の振り返り","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"消えた安全確認がないか差分を調べる","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"security","name":"セキュリティ","state":"working","task":"調査依頼と資料の確認","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"security","name":"セキュリティ","state":"done","task":"調査依頼と資料の確認","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"続き：ゲーム画面の独自性を確認","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"調べ直し2本の保存と照合","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"報告8本の判定と次の依頼文","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "大型アップデート（今日中にできる分を全部）",
-    "updated_at":  "2027-01-02T18:16:47+09:00"
+    "updated_at":  "2027-01-02T18:17:23+09:00"
 }
