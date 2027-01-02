@@ -7,7 +7,7 @@
         {"id":"core-dev","name":"本体実装","state":"working","task":"伏せ字の穴と安全の直し4","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"working","task":"会話の決まり3つを足す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"横顔の唇と2Dの表情の試作","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"storage-pco","name":"ストレージ/PCO","state":"working","task":"SolidWorks入れ直しの下調べ","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"SolidWorks入れ直しの下調べ","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"working","task":"同期と伏せ字の漏れを直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"qa-real-machine","name":"実機QA","state":"done","task":"Alyaの重さと速さを測る","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"security","name":"セキュリティ","state":"done","task":"今日の変更の安全審査","progress":0,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"報告8本の判定と次の依頼文","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "大型アップデート（今日中にできる分を全部）",
-    "updated_at":  "2027-01-02T12:08:10+09:00"
+    "updated_at":  "2027-01-02T12:20:08+09:00"
 }
