@@ -5,7 +5,7 @@
         {"id":"pm","name":"PM","state":"working","task":"社長の返事を記録して割り振り","next_step":"社長に、版の指紋の別案と「移す」の対象を確かめる","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"版の指紋の別の案","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"安全の直し1〜3を当てる","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"voice-dev","name":"音声・会話","state":"done","task":"続き：吹き出しの自分の言葉を伏せ字に","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"voice-dev","name":"音声・会話","state":"working","task":"断りや確認の文も性格に合わせる","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"waiting-approval","task":"男性の横顔を写真で見てもらう","next_step":"社長に、横顔の写真の良し悪しを決めてほしい","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"高専フォルダーをD:へ移した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"AI分担の一式が完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
