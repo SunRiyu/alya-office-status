@@ -3,7 +3,7 @@
     "company":  "Alya開発会社",
     "employees":  [
         {"id":"pm","name":"PM","state":"working","task":"大型アップデートの割り振り","next_step":"社長の作業: SolidWorksの図面の場所とインストーラーの版を確認","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"architect","name":"設計","state":"done","task":"届いた報告8本の判定","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"architect","name":"設計","state":"working","task":"題目調査の使える手を抜き出す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"done","task":"伏せ字の穴と安全の直し4","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"会話の決まり3つを足す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"横顔の唇と2Dの表情の試作","progress":0,"location":"desk","carrying":null,"visit_to":null},
