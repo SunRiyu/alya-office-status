@@ -5,7 +5,7 @@
         {"id":"pm","name":"PM","state":"working","task":"止まっていた2件を再開","next_step":"朝の判断12件は返事待ちのまま","progress":10,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"壁紙とフクロウの実装仕様","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"core-dev","name":"本体実装","state":"working","task":"添付の返事が返らない原因調査","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"voice-dev","name":"音声・会話","state":"working","task":"吹き出しの自分の言葉を伏せ字に","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"voice-dev","name":"音声・会話","state":"done","task":"吹き出しの自分の言葉を伏せ字に","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"working","task":"男性の横顔の奥行きを直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"高専フォルダーをD:へ移した","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"sync-dev","name":"知識同期","state":"done","task":"AI分担の一式が完成","progress":100,"location":"desk","carrying":null,"visit_to":null},
@@ -16,5 +16,5 @@
         {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"スキルの試しと依頼文の点検案","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "夜の大型アップデート（キャラをリアルに）",
-    "updated_at":  "2027-01-02T11:16:25+09:00"
+    "updated_at":  "2027-01-02T11:22:25+09:00"
 }
