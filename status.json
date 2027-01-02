@@ -13,8 +13,8 @@
         {"id":"security","name":"セキュリティ","state":"done","task":"今日の変更の安全審査","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"legal-auditor","name":"法監査委員","state":"done","task":"ゲーム画面の独自性を確認","progress":100,"location":"desk","carrying":null,"visit_to":null},
         {"id":"docs-records","name":"記録・進行表","state":"done","task":"今日の順番表に直す","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"prompt-governor","name":"プロンプト統括","state":"working","task":"報告8本の判定と次の依頼文","progress":0,"location":"desk","carrying":null,"visit_to":null}
+        {"id":"prompt-governor","name":"プロンプト統括","state":"done","task":"報告8本の判定と次の依頼文","progress":0,"location":"desk","carrying":null,"visit_to":null}
     ],
     "goal":  "大型アップデート（今日中にできる分を全部）",
-    "updated_at":  "2027-01-02T12:06:21+09:00"
+    "updated_at":  "2027-01-02T12:08:10+09:00"
 }
