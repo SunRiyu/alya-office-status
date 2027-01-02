@@ -4,7 +4,7 @@
     "employees":  [
         {"id":"pm","name":"PM","state":"waiting-approval","task":"社長の返事待ち（外の読み取り）","next_step":"確かめたい: 3つ目の返事は「会社の外も読んでいい」か","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"architect","name":"設計","state":"done","task":"題目調査の使える手を抜き出す","progress":0,"location":"desk","carrying":null,"visit_to":null},
-        {"id":"core-dev","name":"本体実装","state":"working","task":"0.36.1の全体試験と版出し","progress":0,"location":"desk","carrying":null,"visit_to":null},
+        {"id":"core-dev","name":"本体実装","state":"working","task":"定期整理の自動登録も確認カードに","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"voice-dev","name":"音声・会話","state":"done","task":"会話の決まり3つを足す","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"ui-dev","name":"画面・UI","state":"done","task":"横顔の唇と2Dの表情の試作","progress":0,"location":"desk","carrying":null,"visit_to":null},
         {"id":"storage-pco","name":"ストレージ/PCO","state":"done","task":"SolidWorks入れ直しの下調べ","progress":0,"location":"desk","carrying":null,"visit_to":null},
